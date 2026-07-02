@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rohit Garg — Full-Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================= -->
+<!--  TOP BAR (like a window title bar)             -->
+<!-- ============================================= -->
+<header class="titlebar">
+  <div class="titlebar-dots">
+    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+  </div>
+  <div class="titlebar-path">~/portfolio — rohit-garg</div>
+</header>
+
+<div class="editor-shell">
+
+  <!-- ============================================= -->
+  <!--  SIDEBAR (file explorer style navigation)      -->
+  <!-- ============================================= -->
+  <nav class="sidebar">
+    <div class="sidebar-label">EXPLORER</div>
+    <ul class="file-tree">
+      <li><button class="tree-item active" data-target="about">📄 About.tsx</button></li>
+      <li><button class="tree-item" data-target="projects">📁 Projects.tsx</button></li>
+      <li><button class="tree-item" data-target="skills">📄 Skills.json</button></li>
+      <li><button class="tree-item" data-target="contact">📄 Contact.tsx</button></li>
+    </ul>
+
+    <div class="sidebar-footer">
+      <!-- CHANGE THIS: add your GitHub username -->
+      <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener" class="icon-link" aria-label="GitHub">GH</a>
+      <a href="https://www.linkedin.com/in/roni-gamer-a50a48301" target="_blank" rel="noopener" class="icon-link" aria-label="LinkedIn">IN</a>
+      <a href="https://www.instagram.com/life_time_025" target="_blank" rel="noopener" class="icon-link" aria-label="Instagram">IG</a>
+      <a href="https://youtube.com/@singonlyy22" target="_blank" rel="noopener" class="icon-link" aria-label="YouTube">YT</a>
+      <!-- CHANGE THIS: add your email -->
+      <a href="mailto:you@example.com" class="icon-link" aria-label="Email">✉</a>
+    </div>
+  </nav>
+
+  <main class="editor-main">
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="tab active" data-target="about">About.tsx</button>
+      <button class="tab" data-target="projects">Projects.tsx</button>
+      <button class="tab" data-target="skills">Skills.json</button>
+      <button class="tab" data-target="contact">Contact.tsx</button>
+    </div>
+
+    <!-- ============================================= -->
+    <!--  HERO / ABOUT SECTION                          -->
+    <!-- ============================================= -->
+    <section id="about" class="panel active">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="blob blob-3"></span>
+      </div>
+
+      <div class="code-line reveal"><span class="ln">1</span><span class="kw">const</span> <span class="var">developer</span> = {</div>
+      <div class="hero">
+        <p class="eyebrow reveal">// hello, I'm</p>
+        <h1 class="hero-name reveal" data-delay="1">Rohit Garg</h1>
+        <p class="hero-role reveal" data-delay="2">
+          <span id="typing-text"></span><span class="cursor">|</span>
+        </p>
+        <p class="hero-bio reveal" data-delay="3">
+          I build things for the web — from clean, fast front-ends to
+          reliable back-end systems. This portfolio itself is proof:
+          static, fast, and pushed straight from GitHub.
+          <!-- CHANGE THIS bio to describe yourself -->
+        </p>
+        <div class="hero-actions reveal" data-delay="4">
+          <a href="#" class="btn btn-primary" download>Download Résumé</a>
+          <a href="#" class="btn btn-ghost" data-target="contact" onclick="return false;">Get in touch →</a>
+        </div>
+      </div>
+      <div class="code-line reveal"><span class="ln">9</span>};</div>
+    </section>
+
+    <!-- ============================================= -->
+    <!--  PROJECTS SECTION                              -->
+    <!-- ============================================= -->
+    <section id="projects" class="panel">
+      <p class="section-eyebrow reveal">// projects</p>
+      <h2 class="section-title reveal">Things I've built</h2>
+
+      <div class="project-grid">
+
+        <article class="project-card reveal" data-delay="1">
+          <div class="project-card-head">
+            <span class="file-icon">📦</span>
+            <h3>Project One</h3>
+          </div>
+          <p class="project-desc">One or two lines about what this project does and the problem it solves.</p>
+          <div class="project-tags">
+            <span class="tag">React</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">MongoDB</span>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener">Live demo →</a>
+            <a href="#" target="_blank" rel="noopener">Source →</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-delay="2">
+          <div class="project-card-head">
+            <span class="file-icon">📦</span>
+            <h3>Project Two</h3>
+          </div>
+          <p class="project-desc">One or two lines about what this project does and the problem it solves.</p>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Flask</span>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener">Live demo →</a>
+            <a href="#" target="_blank" rel="noopener">Source →</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-delay="3">
+          <div class="project-card-head">
+            <span class="file-icon">📦</span>
+            <h3>Project Three</h3>
+          </div>
+          <p class="project-desc">One or two lines about what this project does and the problem it solves.</p>
+          <div class="project-tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">CSS</span>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank" rel="noopener">Live demo →</a>
+            <a href="#" target="_blank" rel="noopener">Source →</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============================================= -->
+    <!--  SKILLS SECTION                                -->
+    <!-- ============================================= -->
+    <section id="skills" class="panel">
+      <p class="section-eyebrow reveal">// skills</p>
+      <h2 class="section-title reveal">Skills.json</h2>
+
+      <div class="json-block reveal">
+        <div class="json-row"><span class="json-key">"languages"</span>: [<span class="json-str">"JavaScript"</span>, <span class="json-str">"TypeScript"</span>, <span class="json-str">"Python"</span>],</div>
+        <div class="json-row"><span class="json-key">"frontend"</span>: [<span class="json-str">"React"</span>, <span class="json-str">"HTML"</span>, <span class="json-str">"CSS"</span>, <span class="json-str">"Tailwind"</span>],</div>
+        <div class="json-row"><span class="json-key">"backend"</span>: [<span class="json-str">"Node.js"</span>, <span class="json-str">"Express"</span>, <span class="json-str">"MongoDB"</span>, <span class="json-str">"Flask"</span>],</div>
+        <div class="json-row"><span class="json-key">"tools"</span>: [<span class="json-str">"Git"</span>, <span class="json-str">"GitHub"</span>, <span class="json-str">"VS Code"</span>, <span class="json-str">"Figma"</span>]</div>
+      </div>
+      <!-- CHANGE THIS: edit the skill lists above to match what you actually know -->
+
+      <div class="skill-bars">
+        <div class="skill-bar-row reveal" data-delay="1">
+          <span class="skill-bar-label">JavaScript</span>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:85%"></div></div>
+        </div>
+        <div class="skill-bar-row reveal" data-delay="2">
+          <span class="skill-bar-label">Python</span>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:80%"></div></div>
+        </div>
+        <div class="skill-bar-row reveal" data-delay="3">
+          <span class="skill-bar-label">React</span>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="--pct:75%"></div></div>
+        </div>
+      </div>
+      <!-- CHANGE THIS: adjust the --pct values to reflect your actual skill level -->
+    </section>
+
+    <!-- ============================================= -->
+    <!--  CONTACT SECTION                               -->
+    <!-- ============================================= -->
+    <section id="contact" class="panel">
+      <p class="section-eyebrow reveal">// contact</p>
+      <h2 class="section-title reveal">Let's build something</h2>
+      <p class="contact-sub reveal">Open to opportunities, collaborations, or just a chat about code.</p>
+
+      <div class="contact-grid">
+        <!-- CHANGE THIS: add your email -->
+        <a href="mailto:you@example.com" class="contact-card reveal" data-delay="1">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">you@example.com</span>
+        </a>
+        <!-- CHANGE THIS: add your GitHub username -->
+        <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener" class="contact-card reveal" data-delay="2">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">@YOUR-USERNAME</span>
+        </a>
+        <a href="https://www.linkedin.com/in/roni-gamer-a50a48301" target="_blank" rel="noopener" class="contact-card reveal" data-delay="3">
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">roni-gamer</span>
+        </a>
+        <a href="https://www.instagram.com/life_time_025" target="_blank" rel="noopener" class="contact-card reveal" data-delay="4">
+          <span class="contact-label">Instagram</span>
+          <span class="contact-value">@life_time_025</span>
+        </a>
+        <a href="https://youtube.com/@singonlyy22" target="_blank" rel="noopener" class="contact-card reveal" data-delay="5">
+          <span class="contact-label">YouTube</span>
+          <span class="contact-value">@singonlyy22</span>
+        </a>
+      </div>
+
+      <form id="contact-form" class="contact-form reveal">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" id="contact-submit">Send message</button>
+        <p id="form-status" class="form-status" role="status"></p>
+      </form>
+    </section>
+
+  </main>
+</div>
+
+<footer class="footer">
+  <span>Built with <code>&lt;html&gt;</code> + <code>&lt;3</code> — deployed via GitHub Pages</span>
+</footer>
+
+<!-- ============================================= -->
+<!--  AI CHAT ASSISTANT (floating widget)           -->
+<!-- ============================================= -->
+<button id="chat-toggle" class="chat-toggle" aria-label="Open chat assistant">
+  <span class="chat-toggle-icon">💬</span>
+  <span class="chat-toggle-pulse"></span>
+</button>
+
+<div id="chat-window" class="chat-window">
+  <div class="chat-header">
+    <div>
+      <strong>Rohit's Assistant</strong>
+      <span class="chat-status">● online</span>
+    </div>
+    <button id="chat-close" aria-label="Close chat">✕</button>
+  </div>
+  <div id="chat-body" class="chat-body">
+    <div class="chat-msg bot">
+      Hi! I'm Rohit's portfolio assistant 👋 Ask me about his skills, projects, or how to get in touch.
+    </div>
+  </div>
+  <div class="chat-suggestions" id="chat-suggestions">
+    <button class="chip">What are his skills?</button>
+    <button class="chip">Show me his projects</button>
+    <button class="chip">How do I contact him?</button>
+  </div>
+  <form id="chat-input-form" class="chat-input-row">
+    <input type="text" id="chat-input" placeholder="Type a message..." autocomplete="off">
+    <button type="submit" aria-label="Send">➤</button>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
